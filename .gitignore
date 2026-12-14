@@ -1,2 +1,6 @@
 **/.terragrunt-cache
 **/.terraform.lock.hcl
+
+# Provider downloads from local `tofu init`
+.terraform/
+.terraform.lock.hcl
